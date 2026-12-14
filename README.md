@@ -1,5 +1,10 @@
 # Aghasalim Mustafazada
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/face-dark.png">
+  <img src="assets/face-light.png" width="170" align="right" alt="Photo of Aghasalim Mustafazada">
+</picture>
+
 Third year AI student at Howest, Belgium, and co-founder and CTO of
 [SIBA](https://siba.az), a small company in Baku that builds AI assistants in
 Azerbaijani. I work on language models and on how to evaluate them: retrieval,
